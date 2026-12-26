@@ -2,7 +2,7 @@ name: Daily AI News
 
 on:
   schedule:
-    # 06:00 AM Taipei Time (UTC+8) is 22:00 UTC previous day
+    # 06:00 AM Taipei Time (UTC+8) is 22:00 UTC previous day 
     - cron: '0 22 * * *'
   workflow_dispatch:
 
